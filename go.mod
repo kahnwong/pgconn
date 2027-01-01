@@ -5,7 +5,7 @@ go 1.27.5
 require (
 	github.com/fatih/color v1.19.0
 	github.com/kahnwong/cli-base-sops v0.0.0-20260710034950-2f3f4da61ace
-	github.com/rs/zerolog v1.35.1
+	github.com/rs/zerolog v1.36.0
 	github.com/spf13/cobra v1.10.2
 	golang.org/x/exp v0.0.0-20261221221335-b60be12c2001
 )
@@ -94,7 +94,7 @@ require (
 	github.com/kahnwong/cli-base v0.0.0-20260430124253-310ea2400611 // indirect
 	github.com/kylelemons/godebug v1.1.0 // indirect
 	github.com/lib/pq v1.12.3 // indirect
-	github.com/mattn/go-colorable v0.1.14 // indirect
+	github.com/mattn/go-colorable v0.1.16 // indirect
 	github.com/mattn/go-isatty v0.0.22 // indirect
 	github.com/mitchellh/go-homedir v1.1.0 // indirect
 	github.com/mitchellh/go-wordwrap v1.0.1 // indirect
